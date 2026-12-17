@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+body {
+  background: url(./sky.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+
+.header {
+  background-color: rgb(216, 188, 46);
+  padding: 20px 0;
+}
+
+.header ul {
+  list-style: none;
+}
+
+.header ul li {
+  display: inline-block;
+  margin: 0 40px;
+}
+
+.header ul li a {
+  text-decoration: none;
+  color: rgb(16, 58, 173);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.heading {
+  margin-top: 220px;
+}
+
+.heading h1 {
+  color: rgb(241, 205, 23);
+  font-size: 55px;
+  margin-bottom: 25px;
+}
+
+.heading p {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  max-width: 750px;
+  margin: auto;
+}
