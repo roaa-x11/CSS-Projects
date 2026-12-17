@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  display: flex;
+  flex: 0 0 300px;
+  justify-content: center;
+  font-size: 60px;
+  color: white;
+  text-transform: uppercase;
+  align-items: center;
+  align-content: center;
+}
+@media screen and (min-width: 576px) {
+  .container {
+    color: beige;
+    display: grid;
+    height: 100vh;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-areas:
+      "one one tow three three"
+      "one one four five five"
+      "six seven seven five five"
+      "six eight nine nine ten";
+  }
+}
+.item-1 {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url(./foto-grid.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+  grid-area: one;
+}
+
+.item-2 {
+  background-color: rgb(59, 194, 239);
+  grid-area: tow;
+}
+
+.item-3 {
+  background-color: rgb(255, 193, 24);
+  grid-area: three;
+}
+
+.item-4 {
+  background-color: rgb(108, 211, 25);
+  grid-area: four;
+}
+
+.item-5 {
+  background-color: rgb(226, 0, 0);
+  grid-area: five;
+}
+
+.item-6 {
+  background-color: gray;
+  grid-area: six;
+}
+
+.item-7 {
+  background-color: rgb(190, 78, 17);
+  grid-area: seven;
+}
+
+.item-8 {
+  background-color: rgb(123, 22, 195);
+  grid-area: eight;
+}
+
+.item-9 {
+  background-color: rgb(30, 57, 9);
+  grid-area: nine;
+}
+
+.item-10 {
+  background-color: rgb(179, 107, 155);
+  grid-area: ten;
+}
